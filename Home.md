@@ -1,5 +1,5 @@
 # ctgov_r_pkg
-This is an R package for accessing data from [ClinicalTrials.Gov](clinicaltrials.gov) _(Data is as of March 2016)_ . 
+This is an R package for accessing data from [ClinicalTrials.Gov](clinicaltrials.gov) _(Data as of March 2016)_ . 
 
 ## Package Name
 CTGovData
