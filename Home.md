@@ -76,6 +76,34 @@ CTGovData
        1. Variables:`SPONSOR_ID`, `NCT_ID`, `SPONSOR_TYPE`, `AGENCY`, `AGENCY_CLASS`
   * Condition data:
        1. Variables: `CONDITION_ID`, `NCT_ID`, `CONDITION`
+* Functions:
+      * `read_raw_clinical_data()`
+      * `read_processed_clinical_data()`
+      * `read_location_data()`
+      * `read_condition_data()`
+      * `read_sponsor_data()`
+      * `search_clinical_trial(kterm)`
+         * @param kterm Disease or primary condition under observation
+         * @return A list of Clinical trial processed table only specific to the kterm
+      * `search_locations(kterm)`
+         * @param kterm Disease or primary condition under observation
+         * @return A list of Clinical trial location processed table only specific to the kterm
+      * `get_k_value(location, kterm="", start_date, end_date, phase="")`
+         * @description Get K piecewise function based on kterm and location
+         * @param location Facility city
+         * @param kterm Disease or primary condition under observation. Default is blank
+         * @param start_date e.g. Jan 2012
+         * @param end_date e.g. March 2013 
+         * @param phase 0 for Phase 0, Phase 1, Phase 1/Phase 2, Phase 2 and 1 for Phase 3, Phase 4 and Phase 2/Phase 3.                 Default is blank
+         * @return A list containing count of trials in operation per month between start and end date
+      * `plot_k_values(get_k_value_op, start_date, end_date, kterm = "", location = "")`
+         * @description Plot get_k_value output as a step function
+         * @param location Facility city Default is blank
+         * @param kterm Disease or primary condition under observation. Default is blank
+         * @param start_date e.g. Jan 2012
+         * @param end_date e.g. March 2013 
+         * @param phase 0 for Phase 0, Phase 1, Phase 1/Phase 2, Phase 2 and 1 for Phase 3, Phase 4 and Phase 2/Phase 3.                 Default is blank
+         * @return A list containing count of trials in operation per month between start and end date
 * License: 
 * Imports:
     `plyr`,
