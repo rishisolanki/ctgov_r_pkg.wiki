@@ -13,7 +13,7 @@ CTGovData
  * Authors: Rishi Solanki 
  * Email: rsolanki@seas.upenn.edu
  * Description: This package contains datasets from ClinicalTrials.GOV viz.
-  * *  Trial data
+  * Trial data
      1. Raw data: 
          `NCT_ID`,
          `DOWNLOAD_DATE`,
@@ -70,11 +70,11 @@ CTGovData
          `WHY_STOPPED`,
          `AGENCY`,
          `CONDITION`
-  * *  Location data
+  * Location data
        1.  Variables: `FACILITY_ID`, `NCT_ID`, `STATUS`, `FACILITY_NAME`, `CITY`, `STATE`, `ZIP`, `COUNTRY`
-  * *  Sponsor data 
+  * Sponsor data 
        1. Variables:`SPONSOR_ID`, `NCT_ID`, `SPONSOR_TYPE`, `AGENCY`, `AGENCY_CLASS`
-  * *  Condition data:
+  * Condition data:
        1. Variables: `CONDITION_ID`, `NCT_ID`, `CONDITION`
 * License: 
 * Imports:
